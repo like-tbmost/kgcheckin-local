@@ -1,0 +1,28 @@
+{
+  "concurrency": 3,
+  "claimIntervalMs": 30000,
+  "requestTimeoutMs": 12000,
+  "refreshOnEveryRun": true,
+  "credentialsFile": "data/credentials.json",
+  "proxy": "",
+  "notify": {
+    "WECOM_BOT_KEY": "",
+    "DINGTALK_BOT_KEY": "",
+    "DINGTALK_SECRET": "",
+    "FEISHU_BOT_KEY": "",
+    "YUNHU_BOT_KEY": "",
+    "SERVERCHAN_SENDKEY": "",
+    "PUSHPLUS_TOKEN": "",
+    "PUSHPLUS_TOPIC": "",
+    "TG_BOT_TOKEN": "",
+    "TG_CHAT_ID": "",
+    "BARK_KEY": "",
+    "BARK_GROUP": "",
+    "DISCORD_WEBHOOK": "",
+    "MAIL_HOST": "",
+    "MAIL_PORT": "465",
+    "MAIL_USER": "",
+    "MAIL_PASS": "",
+    "MAIL_TO": ""
+  }
+}

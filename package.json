@@ -1,0 +1,23 @@
+{
+  "name": "kgcheckin-local",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "酷狗概念VIP自动签到 · 常驻运行版（青龙/NAS/本机，进程内直调 API，无需 GitHub Actions / PAT）",
+  "main": "src/cli.js",
+  "scripts": {
+    "checkin": "node src/cli.js checkin",
+    "qr": "node src/cli.js qr",
+    "sms": "node src/cli.js sms",
+    "status": "node src/cli.js status",
+    "notify-test": "node src/cli.js notify-test",
+    "test": "node src/cli.js test"
+  },
+  "dependencies": {
+    "axios": "^1.23.0",
+    "qrcode": "^1.5.4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
